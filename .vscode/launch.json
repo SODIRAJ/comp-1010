@@ -1,0 +1,63 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "SodiqRajiA02Q1",
+            "request": "launch",
+            "mainClass": "SodiqRajiA02Q1",
+            "projectName": "Assignments_83151ee1"
+        },
+        {
+            "type": "java",
+            "name": "SodiqRajiA5Q2",
+            "request": "launch",
+            "mainClass": "SodiqRajiA5Q2",
+            "projectName": "Assignments_83151ee1"
+        },
+        {
+            "type": "java",
+            "name": "SodiqRajiA03Q1",
+            "request": "launch",
+            "mainClass": "SodiqRajiA03Q1",
+            "projectName": "Assignments_83151ee1"
+        },
+        {
+            "type": "java",
+            "name": "SodiqRajiA02Q2",
+            "request": "launch",
+            "mainClass": "SodiqRajiA02Q2",
+            "projectName": "Assignments_83151ee1"
+        },
+        {
+            "type": "java",
+            "name": "SodiqRajiA02Q3",
+            "request": "launch",
+            "mainClass": "SodiqRajiA02Q3",
+            "projectName": "Assignments_83151ee1"
+        },
+        {
+            "type": "java",
+            "name": "SodiqRajiA1Q3",
+            "request": "launch",
+            "mainClass": "SodiqRajiA1Q3",
+            "projectName": "Assignments_83151ee1"
+        },
+        {
+            "name": "Simple Debug (Launch) - Java",
+            "type": "java",
+            "request": "launch",
+            "console": "internalConsole",
+            "stepFilters": {
+                "skipClasses": [
+                    "java.*",
+                    "$JDK",
+                    "junit.*",
+                    "Thread"
+                ],
+                "skipSynthetics": false,
+                "skipStaticInitializers": false,
+                "skipConstructors": false
+            }
+        }
+    ]
+}
